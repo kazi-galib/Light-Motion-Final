@@ -1,0 +1,161 @@
+
+/* Personalised adaptation of the Music Artist template by Free Website Templates.
+   Layout structure is adapted; all text and photography below are original to this project. */
+@font-face {
+  font-family: "NixieOne";
+  src: url("../fonts/NixieOne-Regular.woff") format("woff"),
+       url("../fonts/NixieOne-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  --ink: #e9f1ff;
+  --muted: #a8b7d1;
+  --night: #05091a;
+  --panel: #101a35;
+  --blue: #4cc9f0;
+  --violet: #a78bfa;
+  --gold: #ffbd69;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; padding: 0;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 50% 0%, #17234c 0%, var(--night) 58%);
+  font: 16px/1.65 Arial, Helvetica, sans-serif;
+}
+a { color: var(--blue); }
+a:hover { color: #fff; }
+#header {
+  width: min(1120px, calc(100% - 40px));
+  min-height: auto; margin: 0 auto; padding: 26px 0 34px;
+}
+#header .header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 20px; padding: 0 0 34px; margin: 0; overflow: visible;
+}
+#header .header ul {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0;
+  list-style: none; float: none;
+}
+#header .header ul li { margin: 0; float: none; }
+#header .header ul li a {
+  display: block; width: auto; height: auto; padding: 10px 15px;
+  color: #c5d4ef; line-height: 1.2; text-decoration: none;
+  border: 1px solid transparent; border-radius: 999px;
+  text-transform: uppercase; letter-spacing: .12em; font-size: 11px;
+}
+#header .header ul li a:hover,
+#header .header ul li.selected a {
+  color: #fff; border-color: #4cc9f0; background: #172b4d;
+}
+#header .header form { display: none; }
+#header .body, #header .footer {
+  width: min(760px, 100%); margin: 0; padding: 0;
+}
+#header .body a.logo {
+  display: block; margin: 0 0 12px; color: var(--ink);
+  font: 42px/1.15 "NixieOne", Georgia, serif; text-decoration: none;
+  letter-spacing: .04em;
+}
+#header .body a.logo img { display: none; }
+.brand-kicker { color: var(--blue); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; }
+#header .body p {
+  padding: 0; margin: 10px 0 20px; max-width: 650px;
+  color: #c8d5ec; font-size: 17px; line-height: 1.7;
+}
+#header .body p a { color: var(--gold); }
+#header .body a.download {
+  display: inline-flex; align-items: center; width: auto; height: auto;
+  margin: 0; padding: 12px 18px; border: 1px solid #4cc9f0;
+  border-radius: 5px; background: transparent; color: var(--ink);
+  font: 13px Arial, sans-serif; font-style: normal; line-height: 1.2;
+  text-decoration: none; text-transform: uppercase; letter-spacing: .1em;
+}
+#header .body a.download:hover { background: #173354; color: #fff; }
+#header .footer { padding: 25px 0 0; }
+#header .footer p {
+  color: var(--muted); font-size: 13px; line-height: 1.6;
+  border-left: 2px solid var(--violet); padding-left: 14px;
+}
+#header .footer p:before, #header .footer p:after { content: none; }
+#header .footer p a { color: var(--gold); }
+#header .footer > a { float: none; display: inline-block; margin: 10px 0 0; color: var(--gold); }
+#body {
+  width: min(1120px, calc(100% - 40px)); margin: 0 auto;
+  padding: 0 0 70px; display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(230px, .8fr);
+  gap: 34px; overflow: visible;
+}
+#body .content { width: auto; float: none; margin: 0; }
+#body .content > a { display: block; margin: 0 0 24px; overflow: hidden; border-radius: 9px; }
+#body .content > a img {
+  display: block; width: 100%; height: auto; max-height: 470px;
+  object-fit: cover; border: 1px solid #29456f; border-radius: 9px;
+}
+#body .content > a:hover { opacity: .94; }
+#body .content p { color: #c4d0e5; line-height: 1.75; text-align: left; padding: 0 0 18px; }
+#body .content p a { color: var(--gold); }
+#body .content h2 {
+  height: auto; margin: 28px 0 14px; padding: 0;
+  background: none; color: #fff; font: 28px/1.25 "NixieOne", Georgia, serif;
+  letter-spacing: .02em; text-transform: none;
+}
+#body .content h3 { color: var(--blue); font-size: 13px; text-transform: uppercase; letter-spacing: .15em; }
+#body .content div { background: transparent; padding: 0; margin: 0; overflow: visible; }
+#body .content div h3 { padding: 0 0 8px; }
+#body .content div p { color: #c4d0e5; padding: 0 0 14px; }
+.sidebar { min-width: 0; }
+.sidebar > div {
+  background: linear-gradient(145deg, rgba(24,39,76,.95), rgba(12,20,43,.95));
+  border: 1px solid #263c66; border-radius: 9px; padding: 20px; margin: 0 0 18px;
+}
+.sidebar h3 {
+  margin: 0 0 14px; color: var(--gold); font: 20px "NixieOne", Georgia, serif;
+  text-transform: none;
+}
+.sidebar ul { margin: 0; padding: 0; list-style: none; }
+.sidebar li { border-top: 1px solid #273b60; padding: 10px 0; }
+.sidebar li:first-child { border-top: 0; }
+.sidebar li a { color: #c7d5ef; text-decoration: none; font-size: 13px; }
+.sidebar li a:hover { color: #fff; }
+.album img { display: block; width: 100%; height: 150px; object-fit: cover; border-radius: 6px; margin-bottom: 10px; }
+.album span { color: var(--muted); font-size: 13px; }
+.connect a { display: inline-block; margin: 4px 8px 4px 0; color: var(--blue); font-size: 12px; text-decoration: none; }
+#footer {
+  border-top: 1px solid #20365e; background: rgba(3,7,20,.75);
+  margin: 0; padding: 24px 20px; text-align: center; color: #91a2c2; font-size: 12px;
+}
+#footer p { margin: 0; line-height: 1.8; }
+#footer a { color: #d5e3ff; text-decoration: none; }
+#footer a:hover { color: var(--gold); }
+.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+.photo-card { overflow: hidden; border: 1px solid #263c66; border-radius: 9px; background: #0e1831; }
+.photo-card img { display: block; width: 100%; height: 260px; object-fit: cover; }
+.photo-card .caption { padding: 15px 16px 17px; }
+.photo-card .caption small { color: var(--blue); letter-spacing: .12em; font-size: 10px; text-transform: uppercase; }
+.photo-card h3 { margin: 6px 0; color: #fff; font: 21px "NixieOne", Georgia, serif; }
+.photo-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.note { border-left: 2px solid var(--gold); padding: 3px 0 3px 16px; margin: 20px 0; }
+.feature-tool { background: #101e3d; border: 1px solid #31517c; border-radius: 10px; padding: 22px; margin: 20px 0; }
+.feature-tool label { display: block; margin-bottom: 8px; color: #dce8ff; }
+.feature-tool select, .feature-tool button {
+  padding: 12px; border-radius: 5px; border: 1px solid #45618c; font-size: 14px;
+}
+.feature-tool select { width: 100%; max-width: 360px; background: #08132b; color: white; }
+.feature-tool button { display: block; margin-top: 12px; background: #1b5474; color: white; cursor: pointer; }
+.feature-tool button:hover { background: #28799b; }
+#reflectionResult { min-height: 54px; color: #d5e4ff; margin: 14px 0 0; }
+.template-credit { display: inline-block; margin: 12px 0 0; padding: 10px 13px; border: 1px solid var(--gold); border-radius: 5px; color: var(--gold); font-size: 12px; }
+.template-credit:hover { background: rgba(255,189,105,.12); }
+.page-intro { color: var(--muted); max-width: 700px; }
+@media (max-width: 760px) {
+  #header, #body { width: min(100% - 28px, 600px); }
+  #header .header { align-items: flex-start; flex-direction: column; padding-bottom: 25px; }
+  #header .header ul { gap: 2px; }
+  #header .header ul li a { padding: 9px 10px; }
+  #header .body a.logo { font-size: 34px; }
+  #body { display: block; }
+  .sidebar { margin-top: 28px; }
+  .photo-grid { grid-template-columns: 1fr; }
+  .photo-card img { height: auto; max-height: 390px; }
+}

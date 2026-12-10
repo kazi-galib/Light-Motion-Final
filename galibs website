@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Light, Motion & Memory — a personal photography collection by Kazi Galib Shahriar.">
+<title>Home | Light, Motion &amp; Memory</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="header">
+  <div class="header"><ul><li class="selected"><a href="index.html">Home</a></li><li class=""><a href="gallery.html">Gallery</a></li><li class=""><a href="about.html">About</a></li><li class=""><a href="journal.html">Journal</a></li></ul></div>
+  <div class="body">
+    <div class="brand-kicker">A PERSONAL PHOTO JOURNAL</div>
+    <a class="logo" href="index.html">Light, Motion &amp; Memory</a>
+    <p>A personal photography collection about the way light, movement and colour turn passing moments into memories.</p>
+  </div>
+  <div class="footer">
+    <p>A personal collection by Kazi Galib Shahriar. Photographs made meaningful through the moments, colours and feelings they hold.</p>
+    <a href="https://freewebsitetemplates.com/preview/musicartistwebtemplate/index.html" target="_blank" rel="noopener">View the original Music Artist template ↗</a>
+  </div>
+</div>
+
+<div id="body">
+ <main class="content">
+  <a href="gallery.html"><img src="images/blue-orbs.webp" alt="Blue illuminated glass-like forms glowing in a dark exhibition space"></a>
+  <h2>Small moments, vivid worlds</h2>
+  <p>Welcome to my visual journal. I chose these photographs because each one captures a different feeling: wonder, movement, calm, or the strange beauty of things we do not see every day. This is not just a collection of images; it is a record of the moments that made me stop and look.</p>
+  <p>The photographs move between artificial light and natural skies. Some are full of energy, while others invite a slower look. Together, they show how colour and atmosphere can change the way an ordinary moment feels.</p>
+  <h2>Find a feeling in a photograph</h2>
+  <p>Choose the mood you connect with and the page will suggest a photograph to revisit. This small interactive feature is my own JavaScript addition to the original template.</p>
+  <section class="feature-tool">
+   <label for="moodChoice">Which feeling are you looking for?</label>
+   <select id="moodChoice">
+    <option value="">Choose a mood…</option>
+    <option value="wonder">Wonder and curiosity</option>
+    <option value="energy">Energy and freedom</option>
+    <option value="calm">Calm and reflection</option>
+    <option value="change">Change and possibility</option>
+   </select>
+   <button type="button" onclick="suggestPhoto()">Find my photograph</button>
+   <p id="reflectionResult" aria-live="polite">Your photo suggestion will appear here.</p>
+  </section>
+  <p><a class="template-credit" href="https://freewebsitetemplates.com/preview/musicartistwebtemplate/index.html" target="_blank" rel="noopener">Original template: Music Artist Website Template ↗</a></p>
+ </main>
+ <aside class="sidebar">
+  <div><h3>Inside the collection</h3><ul>
+   <li><a href="gallery.html">01 — The colour of wonder</a></li>
+   <li><a href="gallery.html">02 — Patterns in the dark</a></li>
+   <li><a href="gallery.html">03 — A moment in motion</a></li>
+   <li><a href="gallery.html">04 — The sky at day’s end</a></li>
+  </ul></div>
+  <div class="album"><h3>Featured photograph</h3><a href="gallery.html"><img src="images/light-waterfall.webp" alt="Blue strands of light forming a waterfall-like installation"></a><span>Light falling like water — a meeting of technology and emotion.</span></div>
+  <div class="connect"><h3>About this project</h3><p class="page-intro">A student-made photo collection, built by adapting a free HTML template.</p><a href="about.html">Read the story →</a></div>
+ </aside>
+</div>
+<div id="footer"><p>© 2026 Light, Motion &amp; Memory · Created by Kazi Galib Shahriar · Student ID: 26224044 · Adapted from the <a href="https://freewebsitetemplates.com/preview/musicartistwebtemplate/index.html" target="_blank" rel="noopener">Free Website Templates Music Artist template</a>.</p></div>
+<script src="js/main.js"></script>
+</body>
+</html>
